@@ -1,5 +1,7 @@
 # Local Model Scorecard
 
+![Two comparison cards with score dots](art/cover.svg)
+
 A browser app for grading two answers without seeing their original order.
 
 Open `index.html` in a browser. Paste two answers to the same prompt, start a blind review, score each answer, and reveal which input it came from. For a stronger blind test, have someone else paste the answers.
