@@ -1,6 +1,8 @@
 # Local Model Scorecard
 
-**Live app:** https://shahal806.github.io/local-model-scorecard/ — runs in your browser, nothing is uploaded.
+**Open:** [GitHub Pages](https://shahal806.github.io/local-model-scorecard/) · [Hugging Face Space](https://huggingface.co/spaces/sharah/local-model-scorecard)
+
+The app runs in your browser; nothing you enter is uploaded.
 
 ![Two comparison cards with score dots](art/cover.svg)
 
