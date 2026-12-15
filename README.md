@@ -1,5 +1,7 @@
 # Local Model Scorecard
 
+**Live app:** https://shahal806.github.io/local-model-scorecard/ — runs in your browser, nothing is uploaded.
+
 ![Two comparison cards with score dots](art/cover.svg)
 
 A browser app for grading two answers without seeing their original order.
